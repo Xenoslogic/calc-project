@@ -1,3 +1,35 @@
+// 1. Заголовок "Калькулятор верстки" через getElementsByTagName
+const titleElement = document.getElementsByTagName('h1')[0];
+
+// 2. Кнопки "Рассчитать" и "Сброс" через getElementsByClassName
+const handlerButtons = document.getElementsByClassName('handler_btn');
+const calculateButton = handlerButtons[0]; // Кнопка "Рассчитать"
+const resetButton = handlerButtons[1]; // Кнопка "Сброс"
+
+// 3. Кнопка "+" под выпадающим списком через querySelector
+const plusButton = document.querySelector('.screen-btn');
+
+// 4. Элементы с классом other-items:
+// - с классом percent
+const percentItems = document.querySelectorAll('.other-items.percent');
+// - с классом number
+const numberItems = document.querySelectorAll('.other-items.number');
+
+// 5. Input type=range через родителя с классом rollback
+const rangeInput = document.querySelector('.rollback input[type="range"]');
+
+// 6. Span с классом range-value через родителя с классом rollback
+const rangeValueSpan = document.querySelector('.rollback .range-value');
+
+// 7. Все инпуты с классом total-input
+const totalInputs = document.getElementsByClassName('total-input');
+
+// 8. Блоки с классом screen в изменяемую переменную (let)
+let screenBlocks = document.querySelectorAll('.screen');
+
+
+
+
 const appData = {
   title: '',
   screens: '',
